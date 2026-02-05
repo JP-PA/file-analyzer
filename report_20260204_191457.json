@@ -1,0 +1,21 @@
+{
+    "file_name": "example.txt",
+    "size_kb": 0.03,
+    "total_lines": 1,
+    "total_words": 3,
+    "most_common_words": [
+        [
+            "python",
+            1
+        ],
+        [
+            "es",
+            1
+        ],
+        [
+            "increibleeeeeeeee",
+            1
+        ]
+    ],
+    "analysis_time_seconds": 0.014
+}
